@@ -1,6 +1,6 @@
 # Erdős #387 — census of Schinzel-window failures, n <= 250000, k <= 20
 
-Planned repository: https://github.com/davidbp87-droid/erdos-387-schinzel-divisor-census
+Repository: https://github.com/davidbp87-droid/erdos-387-schinzel-divisor-census
 
 ## Problem and finite result (partial advance only)
 

@@ -2,7 +2,7 @@
 
 - Author / submitter: David Balsa <davidbp87@gmail.com>
 - Consent to submit: yes
-- Planned repository URL: https://github.com/davidbp87-droid/erdos-387-schinzel-divisor-census
+- Repository URL: https://github.com/davidbp87-droid/erdos-387-schinzel-divisor-census
 - Status: finite partial advance only. This is not a complete solution of
   Erdős problem #387 and no prize eligibility is claimed.
 
